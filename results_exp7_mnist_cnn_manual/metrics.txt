@@ -1,0 +1,54 @@
+Exp7: MNIST + 手写 CNN
+============================================================
+MNIST_DIR         = F:\Python_Project\ML_2026\data\MNIST\raw
+RESULTS_DIR       = F:\Python_Project\ML_2026\results_exp7_mnist_cnn_manual
+DEVICE            = cuda
+
+超参数设置
+------------------------------
+BATCH_SIZE        = 64
+LEARNING_RATE     = 0.001
+EPOCHS            = 10
+TRAIN_PER_CLASS   = 4000
+VAL_PER_CLASS     = 800
+RANDOM_SEED       = 42
+
+数据规模
+------------------------------
+Train size        = 40000
+Val size          = 8000
+Test size         = 10000
+
+测试集总体结果
+------------------------------
+Test Loss         = 0.041136
+Test Accuracy     = 0.987800
+Macro Precision   = 0.987818
+Macro Recall      = 0.987710
+Macro F1          = 0.987732
+
+各类别指标
+------------------------------
+class 0: precision=0.990835, recall=0.992857, f1=0.991845
+class 1: precision=0.991236, recall=0.996476, f1=0.993849
+class 2: precision=0.991211, recall=0.983527, f1=0.987354
+class 3: precision=0.986207, recall=0.991089, f1=0.988642
+class 4: precision=0.981946, recall=0.996945, f1=0.989389
+class 5: precision=0.984392, recall=0.989910, f1=0.987144
+class 6: precision=0.993664, recall=0.982255, f1=0.987927
+class 7: precision=0.975096, recall=0.990272, f1=0.982625
+class 8: precision=0.990674, recall=0.981520, f1=0.986075
+class 9: precision=0.992915, recall=0.972250, f1=0.982474
+
+混淆矩阵
+------------------------------
+[[ 973,    2,    1,    0,    0,    1,    2,    1,    0,    0],
+ [   0, 1131,    1,    0,    0,    0,    1,    1,    1,    0],
+ [   1,    2, 1015,    3,    2,    0,    0,    6,    2,    1],
+ [   0,    0,    1, 1001,    0,    3,    0,    3,    2,    0],
+ [   0,    0,    0,    0,  979,    0,    1,    1,    0,    1],
+ [   1,    0,    0,    5,    0,  883,    2,    1,    0,    0],
+ [   4,    4,    0,    1,    2,    6,  941,    0,    0,    0],
+ [   1,    1,    4,    1,    0,    0,    0, 1018,    1,    2],
+ [   1,    0,    2,    4,    3,    1,    0,    4,  956,    3],
+ [   1,    1,    0,    0,   11,    3,    0,    9,    3,  981]]

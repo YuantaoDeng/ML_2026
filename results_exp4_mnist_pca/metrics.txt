@@ -1,0 +1,33 @@
+Exp4: MNIST + 手写 PCA 去噪
+============================================================
+MNIST_DIR            = F:\Python_Project\ML_2026\data\MNIST\raw
+RESULTS_DIR          = F:\Python_Project\ML_2026\results_exp4_mnist_pca
+
+实验设置
+------------------------------
+TRAIN_SAMPLES        = 12000
+TEST_SAMPLES         = 2000
+NOISE_STD            = 0.35
+FINAL_N_COMPONENTS   = 50
+RANDOM_SEED          = 42
+
+总体去噪结果
+------------------------------
+Noisy MSE            = 0.062617
+Denoised MSE         = 0.032101
+MSE Improvement      = 48.73%
+Noisy PSNR           = 12.0331 dB
+Denoised PSNR        = 14.9348 dB
+PSNR Gain            = 2.9017 dB
+Cumulative Variance  = 0.406220
+
+不同主成分个数下的结果
+------------------------------
+k=  5 | MSE=0.059882 | PSNR=12.2271 dB
+k= 10 | MSE=0.050421 | PSNR=12.9739 dB
+k= 20 | MSE=0.041314 | PSNR=13.8391 dB
+k= 30 | MSE=0.036505 | PSNR=14.3765 dB
+k= 50 | MSE=0.032101 | PSNR=14.9348 dB
+k= 80 | MSE=0.030160 | PSNR=15.2057 dB
+k=120 | MSE=0.030470 | PSNR=15.1613 dB
+k=200 | MSE=0.033418 | PSNR=14.7602 dB
