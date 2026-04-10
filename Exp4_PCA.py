@@ -4,7 +4,7 @@ import struct
 import time
 import numpy as np
 import matplotlib
-matplotlib.use("Agg")   # 只保存图片，不弹窗
+matplotlib.use("Agg")   
 import matplotlib.pyplot as plt
 
 
