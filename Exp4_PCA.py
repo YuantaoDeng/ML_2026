@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 # =========================================================
 # 0. 路径与超参数设置
 # =========================================================
-MNIST_DIR = r"F:\Python_Project\ML_2026\data\MNIST\raw"   # 改成你的路径
+MNIST_DIR = r"F:\Python_Project\ML_2026\data\MNIST\raw"   
 RESULTS_DIR = os.path.join(os.getcwd(), "results_exp4_mnist_pca")
 
 RANDOM_SEED = 42
